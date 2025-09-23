@@ -3,7 +3,8 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/stores';
 	import { auth } from '$lib/stores';
-	
+	import { Button } from "$lib/components/ui/button/index.js";
+
 	export let form;
 </script>
 
@@ -53,12 +54,12 @@
 			</div>
 
 			<div>
-				<button
+				<Button
 					type="submit"
 					class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
 				>
 					Sign in
-				</button>
+				</Button>
 			</div>
 		</form>
 	</div>
